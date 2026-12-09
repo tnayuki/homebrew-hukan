@@ -11,8 +11,8 @@
 #   brew tap tnayuki/hukan
 #   brew install --cask hukan
 cask "hukan" do
-  version "4.4.0"
-  sha256 "c668dccfa39a65bcff1c49beb6f42664802ba373adbe7567077ead2e3784364f"
+  version "4.5.0"
+  sha256 "976f52d916161012492fd45b83e1f06d781b3b77e2f6c0530dc1836c9ead3a4c"
 
   url "https://github.com/tnayuki/hukan/releases/download/v#{version}/Hukan.zip"
   name "hukan"
